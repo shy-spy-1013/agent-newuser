@@ -97,10 +97,12 @@ Skill 被触发后，严格按以下 **5 步闭环** 引导用户，严禁上来
 
 ---
 
-## 五、v0.1 下一步行动清单（切入新对话后直接开干）
+## 五、v0.1 推进记录（启动期行动清单归档）
 
-1. 编写 `skills/agent-newuser/SKILL.md`（控制篇幅精炼、遵循渐进式披露、严格写好触发 `description` 与 5 步护栏）；
-2. 编写 `skills/agent-newuser/references/` 下的 3 份按需参考文件（流程图范本、分工具交付模板、分水平话术指南）；
-3. 编写面向小白的人话版 `README.md` 与 `prompt-only/starter-prompt.md`；
-4. 用 Antigravity / OpenCode / WorkBuddy 亲自演练 1～2 个真实办公场景（模拟零基础小白测试），修掉说教感或流程卡点；
-5. 找身边 2～3 位真实朋友试用收集反馈 → 迭代定稿 → 推送至 GitHub 正式首发！
+> 以下为项目启动阶段拟定的初始行动清单，现已基本落地并扩展至 5 份 `references/` 与 `tests/scenarios.md`：
+
+1. [x] 编写 `skills/agent-newuser/SKILL.md`（控制篇幅精炼、遵循渐进式披露、严格写好触发 `description` 与 5 步护栏）；
+2. [x] 编写 `skills/agent-newuser/references/` 下的按需参考文件（已扩展为 5 份：流程图范本、分工具交付模板、分水平话术指南、模拟演练材料、3 层自查与 4 手势指南）；
+3. [x] 编写面向小白的人话版 `README.md` 与 `prompt-only/starter-prompt.md`；
+4. [x] 推送至 GitHub 并发布 `v0.1.0` Release（附纯文本 `agent-newuser.zip`）；
+5. [ ] 邀请真实朋友试用并收集第一轮实战反馈 → 持续迭代打磨至 v0.2！
