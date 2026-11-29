@@ -1,0 +1,26 @@
+name: 体验反馈
+description: 用 agent-newuser 时觉得哪里费劲、卡住了，或希望增加什么功能
+title: "[反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请**不要填写任何公司名、客户名、真实业务数字或原稿内容**。
+        如果你的 Agent 已经帮你整理好了反馈卡片，直接整段粘贴到最后一栏就行，前两栏可以不填。
+  - type: input
+    id: tool
+    attributes:
+      label: 使用的工具
+      placeholder: 例如：WorkBuddy / 腾讯元宝 / Codex / 豆包
+  - type: input
+    id: scenario
+    attributes:
+      label: 场景类型
+      placeholder: 例如：数据分析报告 / 会议纪要 / 周报
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 遇到的问题或建议
+      description: 卡在哪一步、哪里听着费劲、希望增加什么功能
+    validations:
+      required: true
