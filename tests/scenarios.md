@@ -1,4 +1,4 @@
-# Agent-newuser 验收测试场景（持续更新，当前 v0.5.2）
+# Agent-newuser 验收测试场景（持续更新，当前 v0.5.3）
 
 本文档位于 Skill 目录之外，专门用于在发布前通过人工扮演或跨工具实测（WorkBuddy / OpenCode / Codex / Antigravity / 免费网页 AI），检验 `agent-newuser` 是否真正做到**触发准确、不抢戏、说人话、能闭环**。
 

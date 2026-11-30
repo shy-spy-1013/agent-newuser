@@ -5,7 +5,7 @@ license: MIT
 compatibility: 适用于支持 Agent Skills (agentskills.io) 标准的工具。纯 Markdown 规范，无需执行外部脚本。
 metadata:
   author: agent-newuser
-  version: "0.5.2"
+  version: "0.5.3"
 ---
 
 # Agent-newuser：10～15 分钟造出专业、稳定、越用越懂你的办公助手
@@ -26,7 +26,7 @@ metadata:
 - **异步静默检查更新（仅桌面 Agent）**：开场先直接回复用户，**绝不为了同步查更新拖慢首轮回复**。
   - **支持后台异步时**：开场后在后台异步查一次 `https://api.github.com/repos/shy-spy-1013/agent-newuser/releases/latest` 的 `tag_name`（短超时）；一旦查到远端版本号更大，在下一条合适回复末尾随时插话询问（“顺便提醒，有新版 `vX.Y.Z`，回「先更新」我帮你升级”）。
   - **不支持异步时**：不要在开场或流程中途同步查，改为在**第 4/4 步全部完成后**再查一次更新；若发现新版，顺口询问用户是否升级。
-  - 比较版本号前**先去掉开头的 `v`**，再按数字逐段和本文件的 `metadata.version` 比较（例：`v0.5.2` 等于 `0.5.2`，视为已是最新）；断网、超时、报错一律静默跳过，不打断主线。
+  - 比较版本号前**先去掉开头的 `v`**，再按数字逐段和本文件的 `metadata.version` 比较（例：`v0.5.3` 等于 `0.5.3`，视为已是最新）；断网、超时、报错一律静默跳过，不打断主线。
   - 用户回「先更新」后，才下载 `https://github.com/shy-spy-1013/agent-newuser/releases/latest/download/agent-newuser.zip`，**只替换 `agent-newuser` 文件夹**；没有写权限就下载到本地，引导用户从界面导入。
   - 更新完成后顺口提一句：之前造过的助手，可以说「帮我体检一下 XX 助手」按新标准补齐。
 - **旧助手体检升级**：用户说「帮我体检/升级一下之前造的 XX 助手」时，按 [output-templates.md](references/output-templates.md) 的「旧助手体检升级」一节执行：只补缺失的标准结构，不改动用户调好的偏好、召唤口令和避坑清单，改之前先列出改动等用户点头。
